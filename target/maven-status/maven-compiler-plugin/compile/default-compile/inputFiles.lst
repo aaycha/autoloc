@@ -1,3 +1,5 @@
+C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\aspect\LogginAspect.java
+C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\aspect\perfermonce.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\AutolocApplication.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\domain\Agence.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\domain\CategorieVehicule.java
@@ -22,7 +24,9 @@ C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\repository\Ma
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\repository\PaiementRepository.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\repository\ReservationRepository.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\repository\VehiculeRepository.java
+C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\service\AgenceMapper.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\service\AgenceServiceImpl.java
+C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\service\ClientMapper.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\service\ClientServiceImpl.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\service\ContratServiceImpl.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\service\EmployeServiceImpl.java
@@ -48,3 +52,5 @@ C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\web\controlle
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\web\controller\PaiementController.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\web\controller\ReservationController.java
 C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\web\controller\VehiculeController.java
+C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\web\dto\AgenceDTO.java
+C:\Users\USER\IdeaProjects\autoloc\src\main\java\tn\esprit\autoloc\web\dto\ClientDTO.java

@@ -9,7 +9,7 @@ import tn.esprit.autoloc.web.dto.ClientDTO;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-11-27T11:25:52+0100",
+    date = "2026-12-04T10:19:39+0100",
     comments = "version: 1.5.5.Final, compiler: javac, environment: Java 21.0.11 (Oracle Corporation)"
 )
 @Component
